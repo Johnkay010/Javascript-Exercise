@@ -30,8 +30,7 @@ if(isMember===true){
 
 //Question 19
 let number=15;
-let a= number%3;
-for (a<=number;a++;){
+for (a=3;a<=number;a+=3){
     console.log(a)
 }
 
